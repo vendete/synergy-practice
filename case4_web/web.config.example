@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <system.webServer>
+    <handlers>
+      <add name="httpPlatformHandler" path="*" verb="*" modules="httpPlatformHandler" resourceType="Unspecified" />
+    </handlers>
+    <httpPlatform processPath="C:\PATH\TO\PYTHON\python.exe" arguments="C:\PATH\TO\APP\app.py" startupTimeLimit="20" stdoutLogEnabled="true" stdoutLogFile="C:\PATH\TO\APP\logs\iis">
+      <environmentVariables>
+        <environmentVariable name="TOUR_SQLSERVER" value="Server=localhost\SQLEXPRESS;Database=TourPractice;Trusted_Connection=yes;Encrypt=yes;TrustServerCertificate=yes" />
+      </environmentVariables>
+    </httpPlatform>
+  </system.webServer>
+</configuration>
